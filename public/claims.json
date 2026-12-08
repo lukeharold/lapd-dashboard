@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-21T03:32:46.743162Z",
-  "total": 573,
+  "generated_at": "2026-12-08T07:45:15.021161+00:00",
+  "total": 576,
   "claims": [
     {
       "id": "C25-15559",
@@ -17044,6 +17044,96 @@
       "_source_file": "C27-04950.pdf",
       "agency": "LAPD",
       "pdf_url": "https://pub-2649f1f40fb8463ea964c1c12a499854.r2.dev/C27-04950.pdf"
+    },
+    {
+      "id": "C27-05216",
+      "filed": "2026-11-10",
+      "incident": "2026-11-08",
+      "claimant": "Morgan Argenbright",
+      "age": 31,
+      "sex": "Male",
+      "location": "1755 Highland Avenue, Los Angeles, CA 90028",
+      "neighborhood": "Hollywood",
+      "type": "Use of Force",
+      "narrative": "The claimant was walking in Hollywood while wearing headphones when LAPD officers approached and detained him as a potential suspect. Despite his full compliance and lack of resistance, officers immediately handcuffed him and physically held him against a wall for approximately 35 minutes before determining he was not the person they were seeking and releasing him.",
+      "omission": "LAPD officers used unreasonable and unnecessary physical restraint by immediately handcuffing the claimant and holding him against a wall during an investigative detention, despite his compliance and absence of any resistance, attempt to flee, or threatening behavior.",
+      "amount": 10000.0,
+      "amountDisplay": "$10,000.00",
+      "injuries": "Significant acute emotional distress, fear, humiliation, and embarrassment from being publicly detained, handcuffed, and physically restrained. Loss of freedom of movement and substantial psychological distress.",
+      "attorney": null,
+      "insurance": null,
+      "officer": "Officers Cortez and Torres, Sergeant C. Gobble (Hollywood Division)",
+      "tags": [
+        "wrongful detention",
+        "handcuffing",
+        "emotional distress",
+        "mistaken identity",
+        "hollywood",
+        "investigative stop"
+      ],
+      "_source_file": "C27-05216.pdf",
+      "agency": "LAPD",
+      "pdf_url": "https://pub-2649f1f40fb8463ea964c1c12a499854.r2.dev/C27-05216.pdf"
+    },
+    {
+      "id": "C27-05226",
+      "filed": "2026-11-11",
+      "incident": "2026-06-07",
+      "claimant": "Alaina Marcel",
+      "age": 28,
+      "sex": "Female",
+      "location": "Metro A Line, 103rd Street/Watts Towers Station, Los Angeles, CA 90002",
+      "neighborhood": "Watts",
+      "type": "False Arrest",
+      "narrative": "The claimant was riding the Metro A Line train when an Allied Universal security guard grabbed her arm. After calling 911 to report the assault, LAPD officers arrived and arrested her despite her compliance with their instructions and request to receive a citation instead. She was handcuffed, detained overnight at 77th Street Community Police Station, and released the following morning.",
+      "omission": "The claimant alleges LAPD officers arrested and detained her without sufficient probable cause and used excessive force when initially applying handcuffs, which were excessively tight and caused pain and bruising.",
+      "amount": 40000.0,
+      "amountDisplay": "$40,000.00",
+      "injuries": "Wrist bruising from excessively tight handcuffs that lasted for weeks, immediate physical pain",
+      "attorney": null,
+      "insurance": null,
+      "officer": null,
+      "tags": [
+        "false arrest",
+        "excessive force",
+        "handcuffs",
+        "metro",
+        "overnight detention",
+        "watts"
+      ],
+      "_source_file": "C27-05226.pdf",
+      "agency": "LAPD",
+      "pdf_url": "https://pub-2649f1f40fb8463ea964c1c12a499854.r2.dev/C27-05226.pdf"
+    },
+    {
+      "id": "C27-05243",
+      "filed": "2026-11-12",
+      "incident": "2026-05-27",
+      "claimant": "Marvin Tuggle",
+      "age": 56,
+      "sex": "Male",
+      "location": "180 N Los Angeles St, Los Angeles, CA 90012",
+      "neighborhood": "Downtown Los Angeles",
+      "type": "Use of Force",
+      "narrative": "The claimant contacted law enforcement seeking assistance but was arrested instead. Officers allegedly used excessive force, causing injuries to his head and shoulders. He was held in a police car for hours before being transported to LAC+USC Hospital, where a CT scan revealed a fractured skull. The incident occurred inside the police station.",
+      "omission": "Officers Molina and Rivera allegedly used excessive force against the claimant during his arrest, resulting in a fractured skull and other injuries, despite the claimant initially seeking help from law enforcement.",
+      "amount": 10.0,
+      "amountDisplay": "$10.00",
+      "injuries": "Fractured skull, neck and shoulder injury, loss of memory, concussion, pain and suffering, emotional distress",
+      "attorney": null,
+      "insurance": null,
+      "officer": "Officer Molina, Officer Rivera",
+      "tags": [
+        "excessive-force",
+        "fractured-skull",
+        "police-station",
+        "wrongful-arrest",
+        "head-injury",
+        "hospitalization"
+      ],
+      "_source_file": "C27-05243.pdf",
+      "agency": "LAPD",
+      "pdf_url": "https://pub-2649f1f40fb8463ea964c1c12a499854.r2.dev/C27-05243.pdf"
     }
   ]
 }
