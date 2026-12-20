@@ -6,13 +6,12 @@ const SAMPLE_DATA = [
   { id: "25-3552", filed: "2025-06-30", incident: "2025-04-04", claimant: "Jose Gonzalez", age: null, sex: "Male", location: "47th St E and E Ave R, Palmdale, CA 93552", neighborhood: "Palmdale", type: "Vehicle Collision", narrative: "LA County Sheriff vehicle failed to activate sirens before entering an intersection against a red light, causing a collision.", omission: "Sheriff vehicle failed to activate sirens before entering intersection", amount: 17457.54, amountDisplay: "$17,457.54", injuries: "Vehicle damage", attorney: null, insurance: "Allstate", officer: null, agency: "LASD", tags: ["vehicle collision", "no siren", "intersection", "property damage"] }
 ];
 
-const API_KEY = import.meta.env.VITE_ANTHROPIC_API_KEY;
-const API_HEADERS = {
-  "Content-Type": "application/json",
-  "x-api-key": API_KEY,
-  "anthropic-version": "2023-06-01",
-  "anthropic-dangerous-direct-browser-access": "true",
-};
+const askClaude = (body) =>
+  fetch("/api/ask", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
 
 // Police tape X logo
 const SirenMark = () => (
@@ -148,13 +147,9 @@ const AISummary = ({ claims }) => {
     setLoading(true); setSummary("");
     const claimText = claims.map(c => `Claim ${c.id} (${c.agency}): ${c.type}. ${c.narrative} Amount: ${c.amountDisplay}. Location: ${c.location}.`).join("\n");
     try {
-      const res = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST", headers: API_HEADERS,
-        body: JSON.stringify({
-          model: "claude-sonnet-4-6", max_tokens: 1000,
+      const res = await askClaude({
           system: "You are a research assistant summarizing damage claims filed against LAPD and LASD. Report only what is stated on the claim forms. Use neutral, factual language — no adjectives that editorialize (avoid: troubling, alarming, dramatic, egregious, significant). Return 3–5 short bullet points stating concrete facts: claim type, location, what was alleged, who was named, amounts. Do not draw conclusions.",
           messages: [{ role: "user", content: `Summarize the key facts across these ${claims.length} claims:\n\n${claimText}` }]
-        })
       });
       const data = await res.json();
       setSummary(data.content?.[0]?.text || "No response.");
@@ -243,10 +238,7 @@ const QAPanel = ({ allClaims }) => {
     const newMessages = [...messages, { role: "user", content: text }];
     setMessages(newMessages); setInput(""); setLoading(true);
     try {
-      const res = await fetch("https://api.anthropic.com/v1/messages", {
-        method: "POST", headers: API_HEADERS,
-        body: JSON.stringify({ model: "claude-sonnet-4-6", max_tokens: 1000, system: buildContext(), messages: newMessages })
-      });
+      const res = await askClaude({ system: buildContext(), messages: newMessages });
       const data = await res.json();
       setMessages(prev => [...prev, { role: "assistant", content: data.content?.[0]?.text || "No response." }]);
     } catch {
